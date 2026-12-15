@@ -138,7 +138,7 @@ body{--c:31,58,138}
 .ticks{list-style:none;display:grid;gap:10px;margin:0 0 32px}
 .ticks li{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-weight:500}
 .ticks li::before{content:"\2713";flex:none;width:22px;height:22px;border-radius:50%;background:var(--dark-bg);color:#fff;font-size:.8rem;display:grid;place-items:center;margin-top:2px}
-.link{display:inline-flex;gap:8px;background:var(--dark-bg);color:#fff;padding:14px 30px;border-radius:10px;font-weight:400;font-size:1.05rem;transition:.25s}
+.link{display:inline-flex;gap:8px;background:var(--dark-bg);color:#fff;padding:10px 24px;border-radius:10px;font-weight:400;font-size:1rem;transition:.25s}
 .link:hover{transform:translateX(6px);box-shadow:0 10px 20px rgb(22 22 22 / 30%)}
 .reveal{opacity:0;transform:translateX(-50px);transition:1s cubic-bezier(.2,.8,.2,1)}
 .dimg.reveal{transform:translateX(-50px)}
