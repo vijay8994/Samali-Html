@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MILAN – Meeting Information Location And Arrangement | SAMALI – MoSPI</title>
+<meta name="description" content="MILAN (Meeting Information Location And Arrangement) on SAMALI, the digital services portal of the Ministry of Statistics &amp; Programme Implementation. Check room availability and manage official meeting room bookings efficiently.">
+<meta name="keywords" content="SAMALI, MoSPI, MILAN, Government of India, NIC">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://example.gov.in/milan">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MILAN – SAMALI">
+<meta property="og:description" content="Find a free room and book it online">
+<meta property="og:image" content="images/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/service.css">
+<style>
+body{--c:123,30,63}
+.dbanner .bg{background-image:url(images/milan-banner.jpg)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="topbar">
+ <div class="wrap">
+  <div class="gov"><img src="images/ashok-stambh.svg" alt=""> भारत सरकार<span>·</span>Government of India</div>
+  <div class="tools">
+   <a href="#main">Skip to main content</a>
+   <div class="fsz" role="group" aria-label="Text size">
+    <button data-s="-1" aria-label="Decrease text size">A-</button>
+    <button data-s="0" class="on" aria-label="Normal text size">A</button>
+    <button data-s="1" aria-label="Increase text size">A+</button>
+   </div>
+   <button id="hc" aria-pressed="false">Contrast</button>
+   <button id="dk" aria-pressed="false">Dark</button>
+   <div class="lang"><button class="on" lang="en">English</button><button lang="hi">हिन्दी</button></div>
+  </div>
+ </div>
+</div>
+
+<header class="site" id="site">
+ <div class="wrap">
+  <a href="index.html" class="brand" aria-label="SAMALI home">
+   <img src="images/ashok-stambh.svg" alt="">
+   <h2>SAMALI</h2>
+  </a>
+  <div class="right">
+   <nav class="nav" aria-label="Services">
+    <a href="stira.html">STIRA</a><a href="milan.html">MILAN</a><a href="arise.html">ARISE</a><a href="aebas.html">AEBAS</a>
+   </nav>
+   <a class="btn log" href="/login">Login</a>
+   <button class="toggle" id="toggle" aria-label="Open services menu" aria-expanded="false" aria-controls="mega"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+ <div class="mega" id="mega" hidden>
+  <div class="wrap">
+   <div class="mgrid">
+    <div class="mcol">
+     <a class="mimg" href="stira.html" tabindex="-1" aria-hidden="true"><img src="images/mega-menu-1.jpg" alt="" loading="lazy" width="600" height="240"></a>
+     <h3>STIRA</h3>
+     <ul>
+      <li><a href="stira.html">Raise a requisition <i>›</i></a></li>
+      <li><a href="stira.html">Return an issued item <i>›</i></a></li>
+      <li><a href="stira.html">Track my requests <i>›</i></a></li>
+     </ul>
+     <a class="open" href="stira.html">Open STIRA →</a>
+    </div>
+    <div class="mcol cur">
+     <a class="mimg" href="milan.html" tabindex="-1" aria-hidden="true"><img src="images/mega-menu-3.jpg" alt="" loading="lazy" width="600" height="240"></a>
+     <h3>MILAN</h3>
+     <ul>
+      <li><a href="milan.html">Book a meeting room <i>›</i></a></li>
+      <li><a href="milan.html">Request a hybrid meeting <i>›</i></a></li>
+      <li><a href="milan.html">My bookings <i>›</i></a></li>
+     </ul>
+     <a class="open" href="milan.html">Open MILAN →</a>
+    </div>
+    <div class="mcol">
+     <a class="mimg" href="arise.html" tabindex="-1" aria-hidden="true"><img src="images/mega-menu-4.jpg" alt="" loading="lazy" width="600" height="240"></a>
+     <h3>ARISE</h3>
+     <ul>
+      <li><a href="arise.html">Request a system <i>›</i></a></li>
+      <li><a href="arise.html">Track installation <i>›</i></a></li>
+      <li><a href="arise.html">My assigned assets <i>›</i></a></li>
+     </ul>
+     <a class="open" href="arise.html">Open ARISE →</a>
+    </div>
+    <div class="mcol">
+     <a class="mimg" href="aebas.html" tabindex="-1" aria-hidden="true"><img src="images/mega-menu-2.jpg" alt="" loading="lazy" width="600" height="240"></a>
+     <h3>AEBAS</h3>
+     <ul>
+      <li><a href="aebas.html">View my attendance <i>›</i></a></li>
+     </ul>
+     <a class="open" href="aebas.html">Open AEBAS →</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+<div class="overlay" id="overlay"></div>
+
+<main id="main">
+<!-- SMALL BANNER WITH OVERLAY + HIGHLIGHTED TITLE -->
+<section class="dbanner" aria-label="MILAN">
+ <div class="bg"></div>
+ <div class="inner">
+  <h1>MILAN</h1>
+  <div class="kicker">Meeting Information Location And Arrangement</div>
+  <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><i>›</i><span aria-current="page">MILAN</span></nav>
+ </div>
+</section>
+
+<!-- IMAGE, DETAILS, OPEN BUTTON -->
+<section class="detail" aria-labelledby="t-milan">
+ <div class="wrap">
+  <div class="dimg reveal"><img src="images/service-detail-MILAN.jpg" alt="Meeting room booking" width="800" height="600"></div>
+  <div class="dtxt reveal">
+   <div class="tag">Online Meeting Room Booking</div>
+   <h2 id="t-milan">MILAN</h2>
+   <h3>Find a free room and book it online</h3>
+   <p>MILAN lets you check which meeting rooms are free and book one for your meeting from your dashboard, so there is no need for phone calls, emails or paper requests.</p>
+   <p>Check room availability and manage official meeting room bookings efficiently.</p>
+   <ul class="ticks">
+    <li>Check room availability</li>
+    <li>Book a room for official meetings online</li>
+    <li>Know the status of every booking</li>
+    <li>Keep track of upcoming and past bookings</li>
+   </ul>
+   <!-- change this href to the MILAN dashboard page -->
+   <a class="link" href="/milan/dashboard">Open MILAN ↗</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>© <span id="yr">2027</span> SAMALI | All Rights Reserved, Designed and Developed by <b>MoSPI</b> &amp; <b>NIC</b></p>
+  <ul><li><a href="/privacy-policy">PRIVACY POLICY</a></li><li><a href="/disclaimer">DISCLAIMER</a></li></ul>
+ </div>
+</footer>
+
+<script src="js/service.js"></script>
+<script src="js/lang.js"></script>
+</body>
+</html>
